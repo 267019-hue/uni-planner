@@ -38,7 +38,8 @@ plans/
 │   └── tests/test_bootstrap.py   # Mocked API idempotency tests
 └── docs/
     ├── UBUNTU_TAILSCALE_SETUP.md # Oracle Cloud Ubuntu + Tailscale deploy guide
-    └── ANDROID_SETUP.md          # Vikunja PWA + Fossify Calendar + ICSx5 guide
+    ├── ANDROID_SETUP.md          # Vikunja PWA + Fossify Calendar + ICSx5 guide
+    └── WORKFLOW.md               # Personalized daily/weekly university workflow
 ```
 
 ## Quick Local Test (Windows)
@@ -56,14 +57,15 @@ Validate Compose config:
 docker compose config
 ```
 
-## Deployment & Phone Guides
+## Guides & Workflow
 
 - **Server setup (Oracle Cloud Ubuntu + Tailscale):** [docs/UBUNTU_TAILSCALE_SETUP.md](docs/UBUNTU_TAILSCALE_SETUP.md)
 - **Android setup (Vikunja PWA + Fossify Calendar + ICSx5):** [docs/ANDROID_SETUP.md](docs/ANDROID_SETUP.md)
+- **Daily & weekly planning workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
-## Daily Workflow
+## Workflow Snapshot
 
-1. **Brain-dump & plan** in Vikunja (`Bachelor Thesis`, `Finals & Exams`, `Projects & Deadlines`).
-2. **Drag cards** across Kanban columns based on energy/momentum — no rigid hourly schedules.
-3. **Check Gantt / Next 14 Days** weekly to spot overlapping thesis/exam crunches.
-4. **Glance at Fossify Calendar** on Android for a clean monthly grid of deadlines and automatic reminders synced via ICSx5.
+1. **Work out of `High Priority & Urgent`** — keep **3 active `P4/P5` targets** loaded (Thesis, Project, Finals) and ignore backlog noise.
+2. **Pin Exam Anchors, keep prep undated** — timed exam cards stay open on Fossify Calendar (7d/1d/2h alarms) while undated prep cards move freely to `Exam Ready`.
+3. **Separate hard walls from soft targets** — timed `Hard Deadline` cards vs. all-day weekly soft targets (`start_date` → `due_date` for Gantt visibility).
+4. **Run a 10–15 min weekly audit** — catch slipped dates, scan `Next 14 Days` + Gantt collisions, chase `Waiting / Blocked`, and reload your 3 slots.
