@@ -17,7 +17,7 @@ services:
     ports:
       - "127.0.0.1:3456:3456"
     healthcheck:
-      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:3456/api/v1/info >/dev/null 2>&1 || exit 1"]
+      test: ["CMD", "/app/vikunja/vikunja", "healthcheck"]
       interval: 30s
       timeout: 5s
       retries: 5
