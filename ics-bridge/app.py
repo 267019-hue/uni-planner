@@ -309,7 +309,7 @@ def fetch_all_tasks(
     """Fetch all Vikunja tasks across every page."""
     return _fetch_paginated_list(
         config.vikunja_url,
-        "/api/v1/tasks/all",
+        "/api/v1/tasks",
         config.vikunja_api_token,
         config.per_page,
         config.request_timeout,

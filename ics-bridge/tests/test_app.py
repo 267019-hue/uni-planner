@@ -151,7 +151,7 @@ class TestPaginationAndHttp(unittest.TestCase):
             page = int(parse_qs(parsed.query).get("page", ["1"])[0])
             if parsed.path == "/api/v1/projects":
                 return ([{"id": 1, "title": "Bachelor Thesis"}], {"x-pagination-total-pages": "1"})
-            if parsed.path == "/api/v1/tasks/all":
+            if parsed.path == "/api/v1/tasks":
                 if page == 1:
                     return (
                         [
